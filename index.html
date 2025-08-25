@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>payoo</title>
+    <!-- tailwind added -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- daisy ui added -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <!-- font-awesome added -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css"
+      integrity="sha512-5A8nwdMOWrSz20fDsjczgUidUBR8liPYU+WymTZP1lmY9G6Oc7HlZv156XqnsgNUzTyMefFTcsFH/tnJE/+xBg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- google font added -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Manrope:wght@200..800&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Noto+Serif:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style/style.css" />
+  </head>
+  <body
+    class="h-[100vh] bg-[#F4F5F7] flex justify-center items-center outfit-uniquifier"
+  >
+    <div>
+      <div
+        class="bg-[url('/asset/bg.png')] h-[150px] w-[316px] bg-cover mx-auto flex justify-center items-center"
+      >
+        <img src="./asset/Group.png" alt="" />
+      </div>
+      <form class="w-[402px] bg-white rounded-3xl p-8">
+        <label
+          for="mobile-number"
+          class="block font-medium text-[#080808] text-[16px] mb-4"
+          >Mobile Number</label
+        >
+        <input
+          class="bg-[#F4F5F7] w-[338px] px-4 py-3 mb-4 rounded-[32px] border-none"
+          id="mobile-number"
+          type="text"
+          placeholder="Enter your number"
+        />
+        <label
+          for="pin"
+          class="block font-medium text-[#080808] text-[16px] mb-4"
+          >4 Digit Pin</label
+        >
+        <input
+          class="bg-[#F4F5F7] w-[338px] px-4 py-3 mb-4 rounded-[32px] border-none"
+          id="pin"
+          type="password"
+          placeholder="Enter 4 Digit Pin"
+        />
+        <button
+          id="btn"
+          class="bg-[#0874F2] px-4 py-3 text-[white] w-[338px] rounded-[32px]"
+        >
+          Login
+        </button>
+      </form>
+    </div>
+    <script>
+      document.getElementById("btn").addEventListener("click", function (e) {
+        e.preventDefault();
+        const number = document.getElementById("mobile-number").value;
+
+        const pin = document.getElementById("pin").value;
+        if (number.length < 11) {
+          alert("Invalid number");
+          return;
+        } else if (number.length >= 12) {
+          alert("please provide 11 digit number");
+          return;
+        }
+        if (pin.length < 4) {
+          alert("please input 4 digit pin");
+          return;
+        }
+        window.location.href = "./homes.html";
+      });
+    </script>
+  </body>
+</html>

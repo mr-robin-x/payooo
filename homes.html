@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>home section</title>
+    <!-- tailwind added -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- daisy ui added -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <!-- font-awesome added -->
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+    />
+
+    <!-- google font added -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Manrope:wght@200..800&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Noto+Serif:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style/style.css" />
+  </head>
+  <body class="h-[1000vh] bg-[#F4F5F7] outfit-uniquifier">
+    <section class="w-[450px] bg-white mx-auto rounded-b-[24px]">
+      <nav
+        class="w-[450px] bg-white mx-auto mt-1 px-6 py-3 border-b-[1px] border-b-slate-200"
+      >
+        <div class="nav flex justify-between">
+          <div class="logoandbal flex gap-2 items-center">
+            <div><img class="h-[48px]" src="./asset/Group.png" alt="" /></div>
+            <div class="flex flex-col gap-[4px]">
+              <p class="font-extrabold text-[18px] text-[#080808]">
+                $ <span id="balance">45000</span>
+              </p>
+              <p class="font-[400] text-[16px] text-[#080808] opacity-50">
+                Available Balance
+              </p>
+            </div>
+          </div>
+          <div>
+            <button
+              class="font-[400] text-[16px] text-[#080808] opacity-50 btn btn-outline bg-white"
+            >
+              <i class="fa-solid fa-arrow-right-from-bracket rotate-180"></i>
+              Log Out
+            </button>
+          </div>
+        </div>
+      </nav>
+      <!-- middle-section -->
+      <div
+        class="middle-section w-[450px] text-[#080808] bg-white mt-8 px-6 mx-auto"
+      >
+        <h1 class="font-bold text-2xl mb-[12px]">🔥 Welcome to Payooo!</h1>
+        <p class="font-[400] text-base mb-6 text-[#080808] opacity-50">
+          Enjoy easy and convenient financial services with us. Cashout charge
+          is low and
+        </p>
+      </div>
+      <!-- griding -->
+      <div class="grid grid-cols-3 border-black gap-4 p-6">
+        <div
+          id="add_money"
+          class="min-h-[90px] flex flex-col justify-center items-center rounded-xl px-2 py-5 shadow-md"
+        >
+          <img src="./asset/wallet1.png" alt="" />
+          <h2 class="font-[400] text-[14px] text-[#080808] opacity-70">
+            Add Money
+          </h2>
+        </div>
+
+        <div
+          id="cash_out"
+          class="min-h-[90px] border-[#080808]-opacity-10 flex flex-col justify-center items-center rounded-xl px-2 py-5 shadow-md"
+        >
+          <img src="./asset/send1.png" alt="" />
+          <h2 class="font-[400] text-[14px] text-[#080808] opacity-70">
+            Cash Out
+          </h2>
+        </div>
+        <div
+          id="Transfer_money"
+          class="min-h-[90px] border-[#080808]-opacity-10 flex flex-col justify-center items-center rounded-xl px-2 py-5 shadow-md"
+        >
+          <img src="./asset/money1.png" alt="" />
+          <h2 class="font-[400] text-[14px] text-[#080808] opacity-70">
+            Transfer Money
+          </h2>
+        </div>
+        <div
+          id="bonus"
+          class="min-h-[90px] border-[#080808]-opacity-10 flex flex-col justify-center items-center rounded-xl px-2 py-5 shadow-md"
+        >
+          <img src="./asset/bonus1.png" alt="" />
+          <h2 class="font-[400] text-[14px] text-[#080808] opacity-70">
+            Get Bonus
+          </h2>
+        </div>
+        <div
+          id="pay_bill"
+          class="min-h-[90px] border-[#080808]-opacity-10 flex flex-col justify-center items-center rounded-xl px-2 py-5 shadow-md"
+        >
+          <img src="./asset/purse1.png" alt="" />
+          <h2 class="font-[400] text-[14px] text-[#080808] opacity-70">
+            Pay Bill
+          </h2>
+        </div>
+        <div
+          id="transaction-id"
+          class="min-h-[90px] border-[#080808]-opacity-10 flex flex-col justify-center items-center rounded-xl px-2 py-5 shadow-md"
+        >
+          <img src="./asset/transaction1.png" alt="" />
+          <h2 class="font-[400] text-[14px] text-[#080808] opacity-70">
+            Transactions
+          </h2>
+        </div>
+      </div>
+    </section>
+    <!-- create a form -->
+    <!-- .............................................add money ....................................... -->
+    <section id="add-money" class="toging w-[402px] mx-auto">
+      <h2 class="mt-[31.5px] mb-[16px] font-semibold text-xl color-black">
+        Add Money
+      </h2>
+      <form class="bg-white rounded-3xl p-8" action="">
+        <label
+          class="block font-medium text-[#080808] opacity-70 text-[16px] mb-4"
+          for=""
+          >Select A Bank</label
+        >
+        <select
+          id="pick"
+          class="bg-[#F4F5F7] w-[350px] px-4 py-3 mb-4 rounded-[32px] border-none text-[#080808] opacity-100 font-light"
+        >
+          <option
+            value="pick a bank"
+            disabled
+            selected
+            class="text-[#080808] opacity-100 font-light"
+          >
+            Pick a bank
+          </option>
+          <option class="text-[#080808] opacity-100 font-light">AB Bank</option>
+          <option class="text-[#080808] opacity-100 font-light">
+            Islami Bank Bangladesh
+          </option>
+          <option class="text-[#080808] opacity-100 font-light">
+            Sonali Bank Plc
+          </option>
+          <option class="text-[#080808] opacity-100 font-light">
+            IFIC Bank
+          </option>
+          <option class="text-[#080808] opacity-100 font-light">
+            Dutch Bangla Bank
+          </option>
+          <option class="text-[#080808] opacity-100 font-light">
+            Jamuna Bank
+          </option>
+        </select>
+        <label
+          class="block font-medium text-[#080808] opacity-70 text-[16px] mb-4"
+          for=""
+          >Bank Account Number</label
+        >
+        <input
+          class="bg-[#F4F5F7] w-[350px] px-4 py-3 mb-4 rounded-[32px] border-none"
+          type="text"
+          name=""
+          id="add-money-input"
+          placeholder="Enter 11 digit account number"
+        />
+        <label
+          class="block font-medium text-[#080808] opacity-70 text-[16px] mb-4"
+          for=""
+          >Amount To Add</label
+        >
+        <input
+          id="amountadd"
+          class="bg-[#F4F5F7] w-[350px] px-4 py-3 mb-4 rounded-[32px] border-none"
+          type="text"
+          placeholder="Add amount to add money "
+        />
+        <label
+          class="block font-medium text-[#080808] opacity-70 text-[16px] mb-4"
+          for=""
+          >Pin Number</label
+        >
+        <input
+          class="bg-[#F4F5F7] w-[350px] px-4 py-3 mb-4 rounded-[32px] border-none"
+          type="password"
+          id="add-pin"
+          placeholder="Enter 4 digit pin number"
+        />
+        <button
+          id="bt-add-money"
+          class="bg-[#0874F2] px-4 py-3 text-[white] w-[350px] rounded-[32px]"
+        >
+          Add Money
+        </button>
+      </form>
+    </section>
+    <!-- .............................................cash-out.......................................................... -->
+    <section id="cash-out" class="toging w-[402px] mx-auto">
+      <h2 class="mt-[31.5px] mb-[16px] font-semibold text-xl color-black">
+        Cash Out
+      </h2>
+      <form class="bg-white rounded-3xl p-8" action="">
+        <label
+          class="block font-medium text-[#080808] opacity-70 text-[16px] mb-4"
+          for=""
+          >Agent Number</label
+        >
+        <input
+          class="bg-[#F4F5F7] w-[350px] px-4 py-3 mb-4 rounded-[32px] border-none"
+          type="text"
+          name=""
+          id="cash-out-id"
+          placeholder="Enter 11 digit number"
+        />
+        <label
+          class="block font-medium text-[#080808] opacity-70 text-[16px] mb-4"
+          for=""
+          >Amount</label
+        >
+        <input
+          class="bg-[#F4F5F7] w-[350px] px-4 py-3 mb-4 rounded-[32px] border-none"
+          type="text"
+          placeholder="Enter amount to withdraw"
+          id="wid-amount"
+        />
+        <label
+          class="block font-medium text-[#080808] opacity-70 text-[16px] mb-4"
+          for=""
+          >Pin Number</label
+        >
+        <input
+          class="bg-[#F4F5F7] w-[350px] px-4 py-3 mb-4 rounded-[32px] border-none"
+          type="password"
+          id="wid-pin"
+          placeholder="Enter 4 digit pin number"
+        />
+        <button
+          id="bt-cash--out"
+          class="bg-[#0874F2] px-4 py-3 text-[white] w-[350px] rounded-[32px]"
+        >
+          withdraw Money
+        </button>
+      </form>
+    </section>
+    <!-- ..................................transfer-money.................................................... -->
+    <section id="transfer-money" class="toging w-[402px] mx-auto">
+      <h2 class="mt-[31.5px] mb-[16px] font-semibold text-xl color-black">
+        Transfer Money
+      </h2>
+      <form class="bg-white rounded-3xl p-8" action="">
+        <label
+          class="block font-medium text-[#080808] opacity-70 text-[16px] mb-4"
+          for=""
+          >User Account Number</label
+        >
+        <input
+          class="bg-[#F4F5F7] w-[350px] px-4 py-3 mb-4 rounded-[32px] border-none"
+          type="text"
+          name=""
+          id="ac"
+          placeholder="Enter 11 digit account number"
+        />
+        <label
+          class="block font-medium text-[#080808] opacity-70 text-[16px] mb-4"
+          for=""
+          >Amount</label
+        >
+        <input
+          class="bg-[#F4F5F7] w-[350px] px-4 py-3 mb-4 rounded-[32px] border-none"
+          type="text"
+          id="t-amount"
+          placeholder="Enter amount to transfer"
+        />
+        <label
+          class="block font-medium text-[#080808] opacity-70 text-[16px] mb-4"
+          for=""
+          >Pin Number</label
+        >
+        <input
+          class="bg-[#F4F5F7] w-[350px] px-4 py-3 mb-4 rounded-[32px] border-none"
+          type="password"
+          id="t-pass"
+          placeholder="Enter 4 digit pin number"
+        />
+        <button
+          id="bt-transfer-money"
+          class="bg-[#0874F2] px-4 py-3 text-[white] w-[350px] rounded-[32px]"
+        >
+          Send Now
+        </button>
+      </form>
+    </section>
+    <!-- ........................................get bonus...................................... -->
+    <section id="get-bonus" class="toging w-[402px] mx-auto">
+      <h2 class="mt-[31.5px] mb-[16px] font-semibold text-xl color-black">
+        Get Bonus
+      </h2>
+      <form class="bg-white rounded-3xl p-8" action="">
+        <label
+          class="block font-medium text-[#080808] opacity-70 text-[16px] mb-4"
+          for=""
+          >Enter Bonus Coupon</label
+        >
+        <input
+          class="bg-[#F4F5F7] w-[350px] px-4 py-3 mb-4 rounded-[32px] border-none"
+          type="text"
+          name=""
+          placeholder="Enter your Coupon"
+          id="code"
+        />
+
+        <button
+          id="bt-get-bonus"
+          class="bg-[#0874F2] px-4 py-3 text-[white] w-[350px] rounded-[32px]"
+        >
+          Get Bonus
+        </button>
+      </form>
+    </section>
+    <!-- ...............................................pay bill.............................................................. -->
+    <section id="pay-bill" class="toging w-[402px] mx-auto">
+      <h2 class="mt-[31.5px] mb-[16px] font-semibold text-xl color-black">
+        Pay Bill
+      </h2>
+      <form class="bg-white rounded-3xl p-8" action="">
+        <label
+          class="block font-medium text-[#080808] opacity-70 text-[16px] mb-4"
+          for=""
+          >Select to pay</label
+        >
+        <select
+          class="bg-[#F4F5F7] w-[350px] px-4 py-3 mb-4 rounded-[32px] border-none text-[#080808] opacity-100 font-light"
+          id="pay"
+        >
+          <option
+            value="select one"
+            disabled
+            selected
+            class="text-[#080808] opacity-100 font-light"
+          >
+            select one
+          </option>
+          <option class="text-[#080808] opacity-100 font-light">Tax</option>
+          <option class="text-[#080808] opacity-100 font-light">
+            Electricity
+          </option>
+          <option class="text-[#080808] opacity-100 font-light">
+            Internet
+          </option>
+          <option class="text-[#080808] opacity-100 font-light">
+            Gass bill
+          </option>
+          <option class="text-[#080808] opacity-100 font-light">
+            Water bill
+          </option>
+          <option class="text-[#080808] opacity-100 font-light">Daraz</option>
+        </select>
+        <label
+          class="block font-medium text-[#080808] opacity-70 text-[16px] mb-4"
+          for=""
+          >Biller Account Number</label
+        >
+        <input
+          class="bg-[#F4F5F7] w-[350px] px-4 py-3 mb-4 rounded-[32px] border-none"
+          type="text"
+          name=""
+          id="ac-p"
+          placeholder="Enter 11 digit account number"
+        />
+        <label
+          class="block font-medium text-[#080808] opacity-70 text-[16px] mb-4"
+          for=""
+          >Amount To Pay</label
+        >
+        <input
+          class="bg-[#F4F5F7] w-[350px] px-4 py-3 mb-4 rounded-[32px] border-none"
+          type="text"
+          id="a-pay"
+          placeholder="Enter amount"
+        />
+        <label
+          class="block font-medium text-[#080808] opacity-70 text-[16px] mb-4"
+          for=""
+          >Pin Number</label
+        >
+        <input
+          class="bg-[#F4F5F7] w-[350px] px-4 py-3 mb-4 rounded-[32px] border-none"
+          type="password"
+          id="p-p"
+          placeholder="Enter 4 digit pin number"
+        />
+        <button
+          id="bt-pay-bill"
+          class="bg-[#0874F2] px-4 py-3 text-[white] w-[350px] rounded-[32px]"
+        >
+          Pay Now
+        </button>
+      </form>
+    </section>
+    <!-- ..................................Transaction................................................. -->
+    <section id="trans" class="">
+      <div
+        class="mt-[31.5px] mb-[16px] w-[402px] mx-auto flex justify-between items-center"
+      >
+        <h2 class="font-semibold text-xl text-[#080808] opacity-90">
+          Transaction History
+        </h2>
+        <p class="font-[400] text-[14px] text-[#080808] opacity-50">View all</p>
+      </div>
+      <div id="transaction-container"></div>
+    </section>
+
+    <script src="./homes.js"></script>
+  </body>
+</html>
